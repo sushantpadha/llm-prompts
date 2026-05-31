@@ -1,0 +1,16 @@
+# API keys / env
+.env
+*.key
+secrets/
+
+# Test results (optional: remove if you want to track these)
+tests/results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
